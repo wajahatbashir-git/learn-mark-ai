@@ -1,0 +1,791 @@
+{
+  "sessions": [
+    {
+      "id": "3602425b-747e-43ac-bea6-a8cd2622af96",
+      "status": "closed",
+      "windowMinutes": 3,
+      "windowSeconds": 180,
+      "startTime": "2026-04-29T05:28:06.099Z",
+      "startTimestamp": 1777440486099,
+      "endTime": "2026-04-29T05:28:07.291Z",
+      "entries": [],
+      "defaulters": [],
+      "stats": {
+        "total": 0,
+        "genuine": 0,
+        "suspicious": 0,
+        "invalid": 0,
+        "defaulters": 0
+      }
+    },
+    {
+      "id": "23f5780f-22fe-4cbf-9a76-2539308be12a",
+      "status": "closed",
+      "windowMinutes": 3,
+      "windowSeconds": 180,
+      "startTime": "2026-04-29T05:28:07.294Z",
+      "startTimestamp": 1777440487294,
+      "endTime": "2026-04-29T05:28:08.003Z",
+      "entries": [],
+      "defaulters": [],
+      "stats": {
+        "total": 0,
+        "genuine": 0,
+        "suspicious": 0,
+        "invalid": 0,
+        "defaulters": 0
+      }
+    },
+    {
+      "id": "280cc8e1-4187-49b7-823e-a0e2cca9a6d3",
+      "status": "closed",
+      "windowMinutes": 3,
+      "windowSeconds": 180,
+      "startTime": "2026-04-29T05:28:08.006Z",
+      "startTimestamp": 1777440488006,
+      "endTime": "2026-04-29T05:28:08.604Z",
+      "entries": [],
+      "defaulters": [],
+      "stats": {
+        "total": 0,
+        "genuine": 0,
+        "suspicious": 0,
+        "invalid": 0,
+        "defaulters": 0
+      }
+    },
+    {
+      "id": "c0130f12-ae00-4406-b2b5-cb53f204fc27",
+      "status": "closed",
+      "windowMinutes": 3,
+      "windowSeconds": 180,
+      "startTime": "2026-04-29T05:28:08.606Z",
+      "startTimestamp": 1777440488606,
+      "endTime": "2026-04-29T05:28:08.819Z",
+      "entries": [],
+      "defaulters": [],
+      "stats": {
+        "total": 0,
+        "genuine": 0,
+        "suspicious": 0,
+        "invalid": 0,
+        "defaulters": 0
+      }
+    },
+    {
+      "id": "cc307f7c-e5a5-45b8-8d01-d4d6f501a39c",
+      "status": "closed",
+      "windowMinutes": 3,
+      "windowSeconds": 180,
+      "startTime": "2026-04-29T05:28:08.820Z",
+      "startTimestamp": 1777440488820,
+      "endTime": "2026-04-29T05:28:11.538Z",
+      "entries": [],
+      "defaulters": [],
+      "stats": {
+        "total": 0,
+        "genuine": 0,
+        "suspicious": 0,
+        "invalid": 0,
+        "defaulters": 0
+      }
+    },
+    {
+      "id": "46de045a-c7ac-4285-b910-2b286f500093",
+      "status": "closed",
+      "windowMinutes": 2,
+      "windowSeconds": 120,
+      "startTime": "2026-04-29T05:28:11.542Z",
+      "startTimestamp": 1777440491542,
+      "endTime": "2026-04-29T05:28:12.335Z",
+      "entries": [],
+      "defaulters": [],
+      "stats": {
+        "total": 0,
+        "genuine": 0,
+        "suspicious": 0,
+        "invalid": 0,
+        "defaulters": 0
+      }
+    },
+    {
+      "id": "0481c227-dc36-4302-aa4c-39526e84c0ff",
+      "status": "closed",
+      "windowMinutes": 2,
+      "windowSeconds": 120,
+      "startTime": "2026-04-29T05:28:12.338Z",
+      "startTimestamp": 1777440492338,
+      "endTime": "2026-04-29T05:28:12.497Z",
+      "entries": [],
+      "defaulters": [],
+      "stats": {
+        "total": 0,
+        "genuine": 0,
+        "suspicious": 0,
+        "invalid": 0,
+        "defaulters": 0
+      }
+    },
+    {
+      "id": "9e1ef188-e3fd-43a3-818e-2bd8ab036e56",
+      "status": "closed",
+      "windowMinutes": 2,
+      "windowSeconds": 120,
+      "startTime": "2026-04-29T05:28:12.498Z",
+      "startTimestamp": 1777440492498,
+      "endTime": "2026-04-29T05:28:12.717Z",
+      "entries": [],
+      "defaulters": [],
+      "stats": {
+        "total": 0,
+        "genuine": 0,
+        "suspicious": 0,
+        "invalid": 0,
+        "defaulters": 0
+      }
+    },
+    {
+      "id": "94a0225d-d0d7-4d49-ae54-d97c250c6293",
+      "status": "closed",
+      "windowMinutes": 2,
+      "windowSeconds": 120,
+      "startTime": "2026-04-29T05:28:12.719Z",
+      "startTimestamp": 1777440492719,
+      "endTime": "2026-04-29T05:28:14.669Z",
+      "entries": [],
+      "defaulters": [],
+      "stats": {
+        "total": 0,
+        "genuine": 0,
+        "suspicious": 0,
+        "invalid": 0,
+        "defaulters": 0
+      }
+    },
+    {
+      "id": "9ca0e87e-ba23-4785-a34d-741288ee5658",
+      "status": "closed",
+      "windowMinutes": 2,
+      "windowSeconds": 120,
+      "startTime": "2026-04-29T05:28:14.670Z",
+      "startTimestamp": 1777440494670,
+      "endTime": "2026-04-29T05:28:16.858Z",
+      "entries": [],
+      "defaulters": [],
+      "stats": {
+        "total": 0,
+        "genuine": 0,
+        "suspicious": 0,
+        "invalid": 0,
+        "defaulters": 0
+      }
+    },
+    {
+      "id": "2b26400d-6162-47f0-b9f6-43f024938a6a",
+      "status": "closed",
+      "windowMinutes": 2,
+      "windowSeconds": 120,
+      "startTime": "2026-04-29T05:28:16.860Z",
+      "startTimestamp": 1777440496860,
+      "endTime": "2026-04-29T05:28:17.140Z",
+      "entries": [],
+      "defaulters": [],
+      "stats": {
+        "total": 0,
+        "genuine": 0,
+        "suspicious": 0,
+        "invalid": 0,
+        "defaulters": 0
+      }
+    },
+    {
+      "id": "48458e3e-ae63-4ca3-87fc-47ac00979708",
+      "status": "closed",
+      "windowMinutes": 2,
+      "windowSeconds": 120,
+      "startTime": "2026-04-29T05:28:17.141Z",
+      "startTimestamp": 1777440497141,
+      "endTime": "2026-04-29T05:28:17.300Z",
+      "entries": [],
+      "defaulters": [],
+      "stats": {
+        "total": 0,
+        "genuine": 0,
+        "suspicious": 0,
+        "invalid": 0,
+        "defaulters": 0
+      }
+    },
+    {
+      "id": "aea2eb3a-7faa-4c3f-906c-269edfd2af2c",
+      "status": "closed",
+      "windowMinutes": 2,
+      "windowSeconds": 120,
+      "startTime": "2026-04-29T05:28:17.302Z",
+      "startTimestamp": 1777440497302,
+      "endTime": "2026-04-29T05:28:17.450Z",
+      "entries": [],
+      "defaulters": [],
+      "stats": {
+        "total": 0,
+        "genuine": 0,
+        "suspicious": 0,
+        "invalid": 0,
+        "defaulters": 0
+      }
+    },
+    {
+      "id": "fd27c9bd-6428-4a2c-ad02-8297104795b0",
+      "status": "closed",
+      "windowMinutes": 2,
+      "windowSeconds": 120,
+      "startTime": "2026-04-29T05:28:17.451Z",
+      "startTimestamp": 1777440497451,
+      "endTime": "2026-04-29T05:28:17.613Z",
+      "entries": [],
+      "defaulters": [],
+      "stats": {
+        "total": 0,
+        "genuine": 0,
+        "suspicious": 0,
+        "invalid": 0,
+        "defaulters": 0
+      }
+    },
+    {
+      "id": "2c51c5be-0786-47f2-acc8-677d0acb67ba",
+      "status": "closed",
+      "windowMinutes": 2,
+      "windowSeconds": 120,
+      "startTime": "2026-04-29T05:28:17.615Z",
+      "startTimestamp": 1777440497615,
+      "endTime": "2026-04-29T05:28:17.757Z",
+      "entries": [],
+      "defaulters": [],
+      "stats": {
+        "total": 0,
+        "genuine": 0,
+        "suspicious": 0,
+        "invalid": 0,
+        "defaulters": 0
+      }
+    },
+    {
+      "id": "587c6119-fb41-4c1e-a84f-772936d3e01c",
+      "status": "closed",
+      "windowMinutes": 2,
+      "windowSeconds": 120,
+      "startTime": "2026-04-29T05:28:17.760Z",
+      "startTimestamp": 1777440497760,
+      "endTime": "2026-04-29T05:28:17.907Z",
+      "entries": [],
+      "defaulters": [],
+      "stats": {
+        "total": 0,
+        "genuine": 0,
+        "suspicious": 0,
+        "invalid": 0,
+        "defaulters": 0
+      }
+    },
+    {
+      "id": "5f229717-d4f4-431c-aac7-463392fd75d7",
+      "status": "closed",
+      "windowMinutes": 2,
+      "windowSeconds": 120,
+      "startTime": "2026-04-29T05:28:17.909Z",
+      "startTimestamp": 1777440497909,
+      "endTime": "2026-04-29T05:28:18.109Z",
+      "entries": [],
+      "defaulters": [],
+      "stats": {
+        "total": 0,
+        "genuine": 0,
+        "suspicious": 0,
+        "invalid": 0,
+        "defaulters": 0
+      }
+    },
+    {
+      "id": "3a5fcf93-734d-4691-9dc5-18b1f48e31a5",
+      "status": "closed",
+      "windowMinutes": 2,
+      "windowSeconds": 120,
+      "startTime": "2026-04-29T05:28:18.111Z",
+      "startTimestamp": 1777440498111,
+      "endTime": "2026-04-29T05:29:19.602Z",
+      "entries": [
+        {
+          "name": "Numan Nisar",
+          "studentId": "25CA3316",
+          "timestamp": "2026-04-29T05:28:40.066Z",
+          "responseTime": 21.955,
+          "status": "Genuine",
+          "fraudFlags": [],
+          "trustScore": 100
+        },
+        {
+          "name": "Wajahat Bashir",
+          "studentId": "25CA3325",
+          "timestamp": "2026-04-29T05:29:07.210Z",
+          "responseTime": 49.099,
+          "status": "Genuine",
+          "fraudFlags": [],
+          "trustScore": 100
+        }
+      ],
+      "defaulters": [],
+      "stats": {
+        "total": 2,
+        "genuine": 2,
+        "suspicious": 0,
+        "invalid": 0,
+        "defaulters": 0
+      }
+    },
+    {
+      "id": "03b70e45-9558-4ba9-a0e6-348ccb2eb72f",
+      "status": "closed",
+      "windowMinutes": 3,
+      "windowSeconds": 180,
+      "startTime": "2026-04-29T05:34:35.914Z",
+      "startTimestamp": 1777440875914,
+      "endTime": "2026-04-29T05:37:02.886Z",
+      "entries": [],
+      "defaulters": [],
+      "stats": {
+        "total": 0,
+        "genuine": 0,
+        "suspicious": 0,
+        "invalid": 0,
+        "defaulters": 0
+      }
+    },
+    {
+      "id": "53a015a4-64a0-4262-8e44-e31b9c0e27ba",
+      "status": "closed",
+      "windowMinutes": 3,
+      "windowSeconds": 180,
+      "startTime": "2026-04-29T05:37:03.581Z",
+      "startTimestamp": 1777441023581,
+      "endTime": "2026-04-29T05:40:03.581Z",
+      "entries": [],
+      "defaulters": [],
+      "stats": {
+        "total": 0,
+        "genuine": 0,
+        "suspicious": 0,
+        "invalid": 0,
+        "defaulters": 0
+      }
+    },
+    {
+      "id": "3465d04f-0c19-4e5a-a5de-11086f922b26",
+      "status": "closed",
+      "windowMinutes": 5,
+      "windowSeconds": 300,
+      "startTime": "2026-04-29T05:40:16.904Z",
+      "startTimestamp": 1777441216904,
+      "endTime": "2026-04-29T05:45:16.891Z",
+      "entries": [
+        {
+          "name": "Numan Nisar",
+          "studentId": "25CA3316",
+          "timestamp": "2026-04-29T05:40:32.176Z",
+          "responseTime": 15.272,
+          "status": "Genuine",
+          "fraudFlags": [],
+          "trustScore": 100
+        }
+      ],
+      "defaulters": [],
+      "stats": {
+        "total": 1,
+        "genuine": 1,
+        "suspicious": 0,
+        "invalid": 0,
+        "defaulters": 0
+      }
+    },
+    {
+      "id": "aaf6c7d3-9aca-4280-a73b-94e5927ddc4d",
+      "status": "closed",
+      "windowMinutes": 3,
+      "windowSeconds": 180,
+      "startTime": "2026-04-29T05:46:29.568Z",
+      "startTimestamp": 1777441589568,
+      "endTime": "2026-04-29T05:47:51.556Z",
+      "entries": [
+        {
+          "name": "Numan Nisar",
+          "studentId": "25CA3316",
+          "timestamp": "2026-04-29T05:46:53.124Z",
+          "responseTime": 23.556,
+          "status": "Genuine",
+          "fraudFlags": [],
+          "trustScore": 100
+        },
+        {
+          "name": "Wajahat Bashir",
+          "studentId": "25CA3357",
+          "timestamp": "2026-04-29T05:47:40.610Z",
+          "responseTime": 71.042,
+          "status": "Invalid",
+          "fraudFlags": [
+            "Persistent Mismatch"
+          ],
+          "trustScore": 0
+        }
+      ],
+      "defaulters": [
+        {
+          "name": "WAJAHAT BASHIR",
+          "studentId": "25CA3357",
+          "reason": "Student ID not found in registry.",
+          "trustScore": 0,
+          "ip": "::1",
+          "timestamp": "2026-04-29T05:47:40.610Z"
+        }
+      ],
+      "stats": {
+        "total": 2,
+        "genuine": 1,
+        "suspicious": 0,
+        "invalid": 1,
+        "defaulters": 1
+      }
+    },
+    {
+      "id": "d209cd82-4093-457d-8462-7ba637b6088b",
+      "status": "closed",
+      "windowMinutes": 3,
+      "windowSeconds": 180,
+      "startTime": "2026-04-29T05:50:35.849Z",
+      "startTimestamp": 1777441835849,
+      "endTime": "2026-04-29T05:53:35.840Z",
+      "entries": [],
+      "defaulters": [],
+      "stats": {
+        "total": 0,
+        "genuine": 0,
+        "suspicious": 0,
+        "invalid": 0,
+        "defaulters": 0
+      }
+    },
+    {
+      "id": "1d5ad067-57fe-48d3-9a5d-5492af3593fe",
+      "status": "closed",
+      "windowMinutes": 3,
+      "windowSeconds": 180,
+      "startTime": "2026-04-29T05:55:29.120Z",
+      "startTimestamp": 1777442129120,
+      "endTime": "2026-04-29T05:58:29.120Z",
+      "entries": [
+        {
+          "name": "Numan Nisar",
+          "studentId": "25CA3316",
+          "timestamp": "2026-04-29T05:56:29.560Z",
+          "responseTime": 60.44,
+          "status": "Suspicious",
+          "fraudFlags": [
+            "Location Mismatch: Detected as Bedroom"
+          ],
+          "trustScore": 100,
+          "environment": {
+            "location": "Bedroom",
+            "confidence": 0.85,
+            "mismatch": true
+          }
+        },
+        {
+          "name": "WAJAHAT BASHIR",
+          "studentId": "25CA3325",
+          "timestamp": "2026-04-29T05:57:30.493Z",
+          "responseTime": 121.373,
+          "status": "Suspicious",
+          "fraudFlags": [
+            "Location Mismatch: Detected as Bedroom"
+          ],
+          "trustScore": 100,
+          "environment": {
+            "location": "Bedroom",
+            "confidence": 0.85,
+            "mismatch": true
+          }
+        }
+      ],
+      "defaulters": [],
+      "stats": {
+        "total": 2,
+        "genuine": 0,
+        "suspicious": 2,
+        "invalid": 0,
+        "defaulters": 0
+      }
+    },
+    {
+      "id": "c912a69b-da5e-42d3-a92d-2f711e1e79c6",
+      "status": "closed",
+      "windowMinutes": 3,
+      "windowSeconds": 180,
+      "startTime": "2026-04-29T05:59:55.594Z",
+      "startTimestamp": 1777442395594,
+      "endTime": "2026-04-29T06:00:07.146Z",
+      "entries": [],
+      "defaulters": [],
+      "stats": {
+        "total": 0,
+        "genuine": 0,
+        "suspicious": 0,
+        "invalid": 0,
+        "defaulters": 0
+      }
+    },
+    {
+      "id": "485da2be-5715-495c-a41a-d8714001ddf2",
+      "status": "closed",
+      "windowMinutes": 3,
+      "windowSeconds": 180,
+      "startTime": "2026-04-29T06:07:37.254Z",
+      "startTimestamp": 1777442857254,
+      "endTime": "2026-04-29T06:10:37.263Z",
+      "entries": [
+        {
+          "name": "Numan Nisar",
+          "studentId": "25CA3316",
+          "timestamp": "2026-04-29T06:08:10.755Z",
+          "responseTime": 33.501,
+          "status": "Suspicious",
+          "fraudFlags": [
+            "Location Mismatch: Detected as Off-Campus (Generic)"
+          ],
+          "trustScore": 100,
+          "environment": {
+            "location": "Off-Campus (Generic)",
+            "confidence": 0.7,
+            "mismatch": true
+          }
+        }
+      ],
+      "defaulters": [],
+      "stats": {
+        "total": 1,
+        "genuine": 0,
+        "suspicious": 1,
+        "invalid": 0,
+        "defaulters": 0
+      }
+    },
+    {
+      "id": "ba33bd67-5360-4342-be01-53fa1ffbaca5",
+      "status": "closed",
+      "windowMinutes": 3,
+      "windowSeconds": 180,
+      "startTime": "2026-04-29T06:13:05.273Z",
+      "startTimestamp": 1777443185273,
+      "endTime": "2026-04-29T06:15:50.391Z",
+      "entries": [
+        {
+          "name": "Numan nisar",
+          "studentId": "25CA3316",
+          "timestamp": "2026-04-29T06:13:28.884Z",
+          "responseTime": 23.611,
+          "status": "Suspicious",
+          "fraudFlags": [
+            "Location Mismatch: Detected as Off-Campus (Generic)"
+          ],
+          "trustScore": 100,
+          "environment": {
+            "location": "Off-Campus (Generic)",
+            "confidence": 0.7,
+            "mismatch": true
+          }
+        }
+      ],
+      "defaulters": [],
+      "stats": {
+        "total": 1,
+        "genuine": 0,
+        "suspicious": 1,
+        "invalid": 0,
+        "defaulters": 0
+      }
+    },
+    {
+      "id": "4b01dd74-78ae-47e3-8f11-971339cb8416",
+      "status": "active",
+      "windowMinutes": 3,
+      "windowSeconds": 180,
+      "startTime": "2026-04-29T06:15:51.098Z",
+      "startTimestamp": 1777443351098,
+      "endTime": null,
+      "entries": [],
+      "defaulters": [],
+      "stats": {
+        "total": 0,
+        "genuine": 0,
+        "suspicious": 0,
+        "invalid": 0,
+        "defaulters": 0
+      }
+    },
+    {
+      "id": "52913c7c-b67b-4d5e-968e-e5df7038e722",
+      "status": "closed",
+      "windowMinutes": 3,
+      "windowSeconds": 180,
+      "startTime": "2026-04-29T06:23:19.883Z",
+      "startTimestamp": 1777443799883,
+      "endTime": "2026-04-29T06:23:59.621Z",
+      "entries": [],
+      "defaulters": [],
+      "stats": {
+        "total": 0,
+        "genuine": 0,
+        "suspicious": 0,
+        "invalid": 0,
+        "defaulters": 0
+      }
+    },
+    {
+      "id": "69bc5eb8-7d46-4f1a-994d-cbd1977f0cce",
+      "status": "closed",
+      "windowMinutes": 3,
+      "windowSeconds": 180,
+      "startTime": "2026-04-29T06:24:11.272Z",
+      "startTimestamp": 1777443851272,
+      "endTime": "2026-04-29T06:25:07.606Z",
+      "entries": [],
+      "defaulters": [],
+      "stats": {
+        "total": 0,
+        "genuine": 0,
+        "suspicious": 0,
+        "invalid": 0,
+        "defaulters": 0
+      }
+    },
+    {
+      "id": "ecdd6013-ce41-4a3f-a2cb-a619a977f690",
+      "status": "closed",
+      "windowMinutes": 1,
+      "windowSeconds": 60,
+      "startTime": "2026-04-29T06:25:15.088Z",
+      "startTimestamp": 1777443915088,
+      "endTime": "2026-04-29T06:26:15.100Z",
+      "entries": [],
+      "defaulters": [],
+      "stats": {
+        "total": 0,
+        "genuine": 0,
+        "suspicious": 0,
+        "invalid": 0,
+        "defaulters": 0
+      }
+    },
+    {
+      "id": "96e5b36d-c462-434b-a66d-4e76e94717e1",
+      "status": "closed",
+      "windowMinutes": 3,
+      "windowSeconds": 180,
+      "startTime": "2026-04-29T06:26:48.705Z",
+      "startTimestamp": 1777444008705,
+      "endTime": "2026-04-29T06:29:18.659Z",
+      "entries": [],
+      "defaulters": [],
+      "stats": {
+        "total": 0,
+        "genuine": 0,
+        "suspicious": 0,
+        "invalid": 0,
+        "defaulters": 0
+      }
+    },
+    {
+      "id": "a41a02dc-2004-4434-a198-57f322d400f6",
+      "status": "closed",
+      "windowMinutes": 3,
+      "windowSeconds": 180,
+      "startTime": "2026-04-29T06:29:19.304Z",
+      "startTimestamp": 1777444159304,
+      "endTime": "2026-04-29T06:32:19.314Z",
+      "entries": [
+        {
+          "name": "Wajahat Bashir",
+          "studentId": "25CA3325",
+          "timestamp": "2026-04-29T06:29:48.974Z",
+          "responseTime": 29.67,
+          "status": "Suspicious",
+          "fraudFlags": [
+            "Location Mismatch: Detected as Off-Campus (Generic)"
+          ],
+          "trustScore": 100,
+          "environment": {
+            "location": "Off-Campus (Generic)",
+            "confidence": 0.7,
+            "mismatch": true
+          }
+        },
+        {
+          "name": "Wajahat Bashir",
+          "studentId": "25CA3325",
+          "timestamp": "2026-04-29T06:29:56.562Z",
+          "responseTime": 37.258,
+          "status": "Suspicious",
+          "fraudFlags": [
+            "Duplicate Entry",
+            "Location Mismatch: Detected as Off-Campus (Generic)"
+          ],
+          "trustScore": 100,
+          "environment": {
+            "location": "Off-Campus (Generic)",
+            "confidence": 0.7,
+            "mismatch": true
+          }
+        },
+        {
+          "name": "Numan Nisar",
+          "studentId": "25CA3316",
+          "timestamp": "2026-04-29T06:30:10.063Z",
+          "responseTime": 50.759,
+          "status": "Suspicious",
+          "fraudFlags": [
+            "Location Mismatch: Detected as Off-Campus (Generic)"
+          ],
+          "trustScore": 100,
+          "environment": {
+            "location": "Off-Campus (Generic)",
+            "confidence": 0.7,
+            "mismatch": true
+          }
+        },
+        {
+          "name": "Wajahat Bashir",
+          "studentId": "25CA3325",
+          "timestamp": "2026-04-29T06:30:18.624Z",
+          "responseTime": 59.32,
+          "status": "Suspicious",
+          "fraudFlags": [
+            "Duplicate Entry",
+            "Location Mismatch: Detected as Off-Campus (Generic)"
+          ],
+          "trustScore": 85,
+          "environment": {
+            "location": "Off-Campus (Generic)",
+            "confidence": 0.7,
+            "mismatch": true
+          }
+        }
+      ],
+      "defaulters": [],
+      "stats": {
+        "total": 4,
+        "genuine": 0,
+        "suspicious": 4,
+        "invalid": 0,
+        "defaulters": 0
+      }
+    }
+  ]
+}

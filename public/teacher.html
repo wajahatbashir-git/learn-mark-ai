@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teacher Panel — LearnMark AI</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-brand"><div class="logo-icon">🎓</div><span>LearnMark AI</span></div>
+    <div class="nav-links">
+      <a href="/">Home</a>
+      <a href="/teacher.html" class="active">Teacher</a>
+      <a href="/student.html">Student</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="page-header">
+      <h1>🖥️ Teacher Control Panel</h1>
+      <p>Start sessions, monitor attendance, and detect fraud in real-time</p>
+    </div>
+
+    <!-- Session Controls -->
+    <div class="card" style="margin-bottom:1.5rem" id="controls-card">
+      <div class="card-title">Session Controls</div>
+      <div class="session-controls">
+        <div class="form-group">
+          <label class="form-label" for="window-duration">Window Duration</label>
+          <select class="form-select" id="window-duration">
+            <option value="1">1 Minute</option>
+            <option value="2">2 Minutes</option>
+            <option value="3" selected>3 Minutes</option>
+            <option value="5">5 Minutes</option>
+          </select>
+        </div>
+        <button class="btn btn-primary" id="btn-start-session" onclick="startSession()">▶ Start Session</button>
+        <button class="btn btn-danger" id="btn-end-session" onclick="endSession()" style="display:none">⏹ End Session</button>
+        <button class="btn btn-outline" id="btn-export" onclick="exportCSV()" style="display:none">📥 Export CSV</button>
+      </div>
+    </div>
+
+    <!-- Session Banner -->
+    <div id="session-banner" class="session-banner inactive">
+      <div>
+        <span id="session-status-text" style="font-weight:600;">No active session</span>
+        <span id="session-id-display" style="font-size:0.8rem;color:var(--text-muted);margin-left:1rem;"></span>
+      </div>
+      <div id="live-badge" style="display:none">
+        <span class="live-indicator"><span class="live-dot"></span> Live</span>
+      </div>
+    </div>
+
+    <!-- Timer -->
+    <div id="timer-section" class="card" style="margin-bottom:1.5rem;display:none">
+      <div class="timer-display">
+        <div class="timer-value" id="timer-value">0:00</div>
+        <div style="font-size:0.85rem;color:var(--text-muted);margin-top:0.5rem">Time Remaining</div>
+        <div class="timer-bar"><div class="timer-bar-fill" id="timer-bar-fill" style="width:100%"></div></div>
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats-grid" id="stats-grid">
+      <div class="stat-card total"><div class="stat-value" id="stat-total">0</div><div class="stat-label">Total Entries</div></div>
+      <div class="stat-card genuine"><div class="stat-value" id="stat-genuine">0</div><div class="stat-label">Genuine</div></div>
+      <div class="stat-card suspicious"><div class="stat-value" id="stat-suspicious">0</div><div class="stat-label">Suspicious</div></div>
+      <div class="stat-card invalid"><div class="stat-value" id="stat-invalid">0</div><div class="stat-label">Invalid</div></div>
+      <div class="stat-card" style="border-left: 4px solid var(--invalid)"><div class="stat-value" id="stat-defaulters">0</div><div class="stat-label">Defaulters</div></div>
+    </div>
+
+    <!-- Entries Table -->
+      <!-- AI Risk Analysis Heatmap -->
+      <div id="risk-heatmap-section" style="display:none; margin-bottom: 2rem;">
+        <div class="card">
+          <div class="card-title">🛡️ AI Security Heatmap — Predicted High-Risk Intervals</div>
+          <div id="risk-heatmap" style="display:flex; height: 30px; border-radius: 6px; overflow:hidden; background:rgba(255,255,255,0.05);">
+            <!-- Dynamic segments will go here -->
+          </div>
+          <div style="display:flex; justify-content: space-between; margin-top: 0.5rem; font-size: 0.75rem; color: var(--text-muted);">
+            <span>Start</span>
+            <span>Middle</span>
+            <span>End (High Risk Zone)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- SBGI Graph Intelligence Section -->
+      <div id="sbgi-section" style="display:none; margin-bottom: 2rem;">
+        <div class="card" style="border-color: var(--invalid-border); background: rgba(255, 23, 68, 0.03);">
+          <div class="card-title" style="color: var(--invalid);">🕸️ SBGI — Session Behavior Graph Intelligence</div>
+          <div id="cluster-alerts" style="display:flex; flex-direction:column; gap:0.75rem;">
+            <!-- Coordinated groups will be displayed here -->
+          </div>
+        </div>
+      </div>
+      <div class="card-title">Attendance Entries</div>
+      <div class="table-wrapper">
+        <table class="data-table" id="entries-table">
+          <thead>
+            <tr><th>#</th><th>Name</th><th>Student ID</th><th>Location</th><th>Time</th><th>Trust Score</th><th>Status</th><th>Fraud Flags</th></tr>
+          </thead>
+          <tbody id="entries-body">
+            <tr><td colspan="7"><div class="empty-state"><div class="empty-icon">📋</div><p>No entries yet. Start a session to begin.</p></div></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Defaulters Table -->
+    <div class="card" style="margin-bottom:2rem; border-color: var(--invalid-border)">
+      <div class="card-title" style="color: var(--invalid)">🚩 Defaulters List (Persistent Mismatches)</div>
+      <div class="table-wrapper">
+        <table class="data-table" id="defaulters-table">
+          <thead>
+            <tr><th>#</th><th>Name (Entered)</th><th>Student ID</th><th>Time</th><th>Trust Score</th><th>Reason</th></tr>
+          </thead>
+          <tbody id="defaulters-body">
+            <tr><td colspan="6"><div class="empty-state"><div class="empty-icon">🛡️</div><p>No defaulters detected yet.</p></div></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Session History -->
+    <div class="card">
+      <div class="card-title">Session History</div>
+      <div id="history-list" class="history-list">
+        <div class="empty-state"><p>No past sessions</p></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/js/common.js"></script>
+  <script src="/js/teacher.js"></script>
+</body>
+</html>

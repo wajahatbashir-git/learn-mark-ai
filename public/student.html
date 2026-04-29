@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mark Attendance — LearnMark AI</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <!-- Face API JS -->
+  <script defer src="https://cdn.jsdelivr.net/npm/face-api.js@0.22.2/dist/face-api.min.js"></script>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-brand"><div class="logo-icon">🎓</div><span>LearnMark AI</span></div>
+    <div class="nav-links">
+      <a href="/">Home</a>
+      <a href="/teacher.html">Teacher</a>
+      <a href="/student.html" class="active">Student</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="page-header">
+      <h1>📝 Mark Your Attendance</h1>
+      <p>Enter your details below when the session is active</p>
+    </div>
+
+    <!-- Session Status Banner -->
+    <div id="session-banner" class="session-banner inactive" style="max-width:480px;margin:0 auto 2rem;">
+      <div>
+        <span id="session-status-icon">⏸️</span>
+        <span id="session-status-text" style="font-weight:600;margin-left:0.5rem;">Checking session status...</span>
+      </div>
+      <div id="session-timer" style="font-variant-numeric:tabular-nums;font-weight:700;color:var(--accent-secondary);display:none;"></div>
+    </div>
+
+    <!-- Attendance Form -->
+    <div class="student-form-wrapper" id="form-section">
+      <div class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1.5rem;">
+          <div class="card-title" style="margin-bottom:0">Security Verification</div>
+          <div class="mode-toggle">
+            <button id="mode-manual" class="btn-toggle active" onclick="setMode('manual')">Manual</button>
+            <button id="mode-ai" class="btn-toggle" onclick="setMode('ai')">AI Auto</button>
+          </div>
+        </div>
+
+        <!-- Automated Video Capture UI -->
+        <div id="camera-container" class="camera-card camera-standby">
+          <div class="camera-header">
+            <div class="status-dot"></div>
+            <span id="camera-status-label">Camera Ready</span>
+          </div>
+          
+          <div class="video-preview-wrapper">
+            <video id="camera-preview" autoplay playsinline muted></video>
+            
+            <!-- Countdown Overlay -->
+            <div class="recording-overlay">
+              <div class="countdown-circle">
+                <svg viewBox="0 0 36 36" class="circular-chart">
+                  <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                  <path class="circle" stroke-dasharray="100, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                </svg>
+                <div class="countdown-number"></div>
+              </div>
+              <div class="recording-text">RECORDING EVIDENCE</div>
+            </div>
+
+            <!-- Success Flash -->
+            <div class="success-flash">
+              <div class="check-mark">✓</div>
+            </div>
+            
+            <!-- AI Mode Status Overlay -->
+            <div id="ai-status-overlay" style="display:none; position:absolute; bottom:10px; left:50%; transform:translateX(-50%); background:rgba(0,0,0,0.7); color:white; padding:4px 12px; border-radius:50px; font-size:0.75rem; white-space:nowrap; z-index:4;">
+              Scanning for face...
+            </div>
+          </div>
+          
+          <!-- Manual Record Button -->
+          <button type="button" class="btn btn-outline" id="btn-start-record" onclick="startRecording()" style="width:100%; margin-top:1rem; border-color:var(--accent-primary); color:var(--accent-secondary)">
+            📸 Start Security Recording
+          </button>
+        </div>
+
+        <!-- Manual Fields -->
+        <div id="manual-fields">
+          <form id="attendance-form" onsubmit="return markAttendance(event)">
+              <div class="form-group">
+                <label class="form-label" for="student-name">Full Name</label>
+                <input type="text" class="form-input" id="student-name" placeholder="Enter your full name" required autocomplete="off">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="student-id">Roll Number / Student ID</label>
+                <input type="text" class="form-input" id="student-id" placeholder="e.g. 25CA3325" required autocomplete="off">
+              </div>
+              <button type="submit" class="btn btn-primary" id="btn-mark" style="width:100%" disabled>✋ Mark Attendance</button>
+          </form>
+        </div>
+
+        <!-- AI Mode Info -->
+        <div id="ai-info" style="display:none; text-align:center; padding:1rem;">
+          <p style="font-size:0.85rem; color:var(--text-secondary);">Looking for registered face. Please hold steady.</p>
+          <div id="ai-match-result" style="margin-top:1rem; font-weight:700; color:var(--genuine);"></div>
+          <div style="margin-top:1.5rem; font-size:0.75rem; color:var(--text-muted);">
+            Not registered? <a href="/enroll.html" style="color:var(--accent-secondary)">Enroll Face Here</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Confirmation Display -->
+    <div id="confirmation-section" style="display:none;">
+      <div id="confirmation-card" class="confirmation-card">
+        <div class="confirmation-icon" id="conf-icon"></div>
+        <div class="confirmation-status" id="conf-status"></div>
+        <div id="conf-name" style="font-size:1rem;font-weight:600;margin-bottom:0.25rem;"></div>
+        <div id="conf-id" style="font-size:0.85rem;color:var(--text-muted);margin-bottom:1rem;"></div>
+        <div id="conf-time" style="font-size:0.8rem;color:var(--text-muted);margin-bottom:1rem;"></div>
+        <div id="conf-flags"></div>
+        <button class="btn btn-outline" onclick="resetForm()" style="margin-top:1.5rem;">← Back to Form</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/js/common.js"></script>
+  <script src="/js/faceRecognition.js"></script>
+  <script src="/js/videoCapture.js"></script>
+  <script src="/js/retakeManager.js"></script>
+  <script src="/js/student.js"></script>
+</body>
+</html>
